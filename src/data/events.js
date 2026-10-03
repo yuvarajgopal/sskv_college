@@ -1,47 +1,30 @@
 export const events = [
   {
-    date: 'September 01 ',
-    title: 'BCOM G- shift-II Association Inauguration',
-    description: 'BCOM G- shift-II Association Inauguration',
+    date: 'October 10 onwards',
+    title: 'NAVARATHRI FESTIVAL STARTS',
+    description: 'Join us in celebrating the divine spirit and vibrant traditions of Navarathri.',
   },
   {
-    date: 'September 02',
-    title: ' BCOM CS-shift-II  Association Inauguration ',
-    description: 'BCOM CS-shift-II  Association Inauguration',
+    date: 'October 12',
+    title: ' 16th GRADUATION DAY ',
+    description: 'Celebrating the achievements and memorable milestones of our graduating students',
   },
   
    {
-    date: 'September 03',
-    title: 'BCA shift-II Association Inauguration ',
-    description: 'BCA shift-II Association Inauguration',
+    date: 'October 14',
+    title: 'YOUTH AWAKENING DAY ',
+    description: 'Inspiring young minds to embrace leadership, values, and a vision for a brighter future.',
   },
 
     {
-    date: 'September 05',
-    title: 'Teachers Day Celebration',
-    description: 'Teachers Day Celebration',
+    date: 'October 15 onwards',
+    title: 'UNIVERSITY PRACTICAL EXAMINATIONS START',
+    description: 'Practical examinations commence as students demonstrate their knowledge and skills.',
   },
   {
-    date: 'September 08',
-    title: 'International Literacy Day Celebration',
-    description: 'International Literacy Day Celebration',
+    date: 'October 20',
+    title: 'VIJAYADHASAMI CELEBRATIONS',
+    description: 'Celebrating Vijayadhasami with joy, tradition, and blessings for new beginnings.',
   },
   
-    {
-    date: 'September 09 ',
-    title: ' UBA Program - Planting of Palm trees',
-    description: 'UBA Program - Planting of Palm trees',
-  },
- 
-  {
-    date: 'September 25',
-    title: 'National Seminar by Department of English',
-    description: 'National Seminar by Department of English',
-  },
-  {
-    date: 'September 29',
-    title: "Inter-collegiate Literary Fest",
-    description: "Inter-collegiate Literary Fest",
-  },
-
 ];
