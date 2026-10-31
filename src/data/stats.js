@@ -2,10 +2,10 @@ import { FaBuilding, FaUsers, FaChalkboardTeacher, FaBriefcase, FaHandshake, FaC
 
 export const stats = [
   { icon: FaBuilding, value: 5, suffix: '', label: 'Institutions' },
-  { icon: FaUsers, value: 1495, suffix: '+', label: 'Students' },
-  { icon: FaChalkboardTeacher, value: 70, suffix: '+', label: 'Faculty' },
+  { icon: FaUsers, value: 1600, suffix: '+', label: 'Students' },
+  { icon: FaChalkboardTeacher, value: 80, suffix: '+', label: 'Faculty' },
   { icon: FaBriefcase, value: 75, suffix: '%', label: 'Placement' },
-  { icon: FaHandshake, value: 7, suffix: '', label: 'MOUs' },
-  { icon: FaCertificate, value: 7, suffix: '', label: 'Add on Courses' },
-  { icon: FaCertificate, value: 7, suffix: '', label: 'Value-Added Courses' },
+  { icon: FaHandshake, value: 12, suffix: '', label: 'MOUs' },
+  { icon: FaCertificate, value: 20, suffix: '', label: 'Add on Courses' },
+  { icon: FaCertificate, value: 10, suffix: '', label: 'Value-Added Courses' },
 ];

@@ -7,20 +7,61 @@ import CTABanner from '../../components/sections/CTABanner';
 
 const milestones = [
   {
-    year: 'June 2024',
-    title: 'Nodal College for Placement Drives',
+    year: '08 May 2026',
+    title: 'SIDDHANTHA -IKS',
     desc: 'SSKV College selected as a Nodal College by the Government of Tamil Nadu for conducting placement drives.',
   },
-  {
-    year: 'September 2024',
-    title: 'MOU with Infosys',
-    desc: 'Signed MOU with Infosys enhancing industry-academia collaboration and placement opportunities.',
+   {
+    year: '21 July 2026',
+    title: 'FEDCOT',
+    desc: 'Mou with FEDCOT',
   },
   {
-    year: 'December 2023',
-    title: 'MOU with BHUMI',
-    desc: 'Partnership with BHUMI strengthening student exposure to career paths.',
+    year: '24 August 2026',
+    title: 'SKIP INDIA (NASSCOM)',
+    desc: 'MOU with Skip India',
   },
+   {
+    year: '30 January 2026',
+    title: 'DIGI SKILL',
+    desc: 'Mou with DIGI SKILL',
+  },
+    {
+    year: '27 January 2026',
+    title: 'SOCIETY OF INTELLIGENT SYSTEMS',
+    desc: 'MOU with Society of Intelligent Systems',
+  },
+    {
+    year: '13 September 2026',
+    title: 'PIE - MATHEMATICS ASSOCIATION',
+    desc: 'MOU with Pie Mathematics Association.',
+  },
+    {
+    year: '30 June 2026',
+    title: 'CII',
+    desc: 'MOU with CII',
+  },
+  ,
+    {
+    year: '18 September 2026',
+    title: 'SARVAM TRUST',
+    desc: 'MOU with SARVAM Trust',
+  },
+  ,
+    {
+    year: '08 July 2026',
+    title: 'INFOSYS',
+    desc: 'MOU with INFOSYS',
+  },
+  ,
+    {
+    year: '21 September 2026',
+    title: 'HAND IN HAND',
+    desc: 'MOU with Hand in Hand.',
+  },
+  ,
+  
+ 
 ];
 
 const services = [

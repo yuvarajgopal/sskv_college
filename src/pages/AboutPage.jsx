@@ -462,14 +462,6 @@ export default function AboutPage() {
     <div className="flex flex-col md:flex-row gap-4 justify-center items-center mt-6">
       
       <a
-        href="/annual_report/annual-report-2022-23.docx" target="_blank"
-        rel="noopener noreferrer"
-        className="px-6 py-3 bg-primary-700 text-white rounded-lg shadow hover:bg-primary-800 transition font-semibold"
-      >
-        Annual Report 2022 - 23
-      </a>
-
-      <a
          href="/docs/annual-report-2023-24.docx" target="_blank"
         rel="noopener noreferrer"
         className="px-6 py-3 bg-primary-700 text-white rounded-lg shadow hover:bg-primary-800 transition font-semibold"
@@ -482,6 +474,13 @@ export default function AboutPage() {
         className="px-6 py-3 bg-primary-700 text-white rounded-lg shadow hover:bg-primary-800 transition font-semibold"
       >
         Annual Report 2024 - 25
+      </a>
+       <a
+        href="/annual_report/annual-report-2025-26.docx" target="_blank"
+        rel="noopener noreferrer"
+        className="px-6 py-3 bg-primary-700 text-white rounded-lg shadow hover:bg-primary-800 transition font-semibold"
+      >
+        Annual Report 2025 - 26
       </a>
 
     </div>
