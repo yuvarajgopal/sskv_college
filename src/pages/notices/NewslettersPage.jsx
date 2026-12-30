@@ -37,6 +37,7 @@ const newsletters = [
   },
   {
     title: 'SSKV Reflections Magazine 2026–27',
+    intro: '"Reflections" — the SSKV College magazine launched in February 2016',
     year: 'Academic Year 2026–2027 | Issue 1',
     file: 'sskv_reflection_issue_1.pdf',
     details: Reflections,
@@ -329,10 +330,10 @@ function MagazineCard({ magazine }) {
 
 const editors = [
   ['Dr. K. Thirumamagal', 'Principal – Chief Editor', 'Administration', 'principal@sskvcollege.edu.in', '/administration/principal', 'principal'],
-  ['Ms. H. Anusha', 'Editor', 'English', 'cuttiepies007@gmail.com', '/pdfs/faculty/english/h-anusha.pdf', 'Editor'],
-  ['Dr. B. Valli', 'Associate Editor', 'Tamil', 'sanjusaravanan2014@gmail.com', '/pdfs/faculty/tamil/dr-b-valli.pdf', 'Associateeditor'],
-  ['Dr. P. Anandhalakshmi', 'Editorial Board Member', 'Commerce', 'bcomgeneral49@gmail.com', '/pdfs/faculty/bcom-general/p-anandhalakshmi.pdf', 'Boardmember1'],
-  ['Ms. R. K. Ramya', 'Editorial Board Member', 'Computer Science', 'ramya19111985@gmail.com', '/pdfs/faculty/bca/rk-ramya.pdf', 'Boardmember2'],
+  ['Ms. H. Anusha', 'Editor', 'English', 'editor@sskvcollege.edu.in', '/pdfs/faculty/english/h-anusha.pdf', 'Editor'],
+  ['Dr. B. Valli', 'Associate Editor', 'Tamil', 'associateeditor@sskvcollege.edu.in', '/pdfs/faculty/tamil/dr-b-valli.pdf', 'Associateeditor'],
+  ['Dr. P. Anandhalakshmi', 'Editorial Board Member', 'Commerce', 'boardmember1@sskvcollege.edu.in', '/pdfs/faculty/bcom-general/p-anandhalakshmi.pdf', 'Boardmember1'],
+  ['Ms. R. K. Ramya', 'Editorial Board Member', 'Computer Science', 'Boardmember2@sskvcollege.edu.in', '/pdfs/faculty/bca/rk-ramya.pdf', 'Boardmember2'],
 ];
 
 const articles = [
@@ -475,7 +476,7 @@ function Chronicles() {
         <p>It serves as a record of the institution’s progress, accomplishments and continuing commitment to women’s education.</p>
         <dl className="grid grid-cols-2 gap-4 rounded-xl bg-primary-50 p-5 text-sm sm:grid-cols-3">
           {[
-            ['Title', 'SSKV Chronicles'], ['Starting Year', 'To be confirmed'], ['Frequency', 'Annual'],
+            ['Title', 'SSKV Chronicles'], ['Starting Year', 'March 2026'], ['Frequency', 'Annual'],
             ['Format', 'Online'], ['Type of Publication', 'Newsletter'], ['Language', 'English'],
           ].map(([label, value]) => (
             <div key={label}><dt className="font-semibold text-primary-800">{label}</dt><dd>{value}</dd></div>
@@ -492,7 +493,7 @@ function Chronicles() {
           <ol className="mt-3 list-decimal space-y-1 pl-6">
             {articles.map(title => <li key={title}>{title}</li>)}
           </ol>
-          <h4 className="my-3 font-bold text-primary-800">Proposed articles for 2026</h4>
+          <h4 className="my-3 font-bold text-primary-800">Proposed articles for 2027</h4>
           <ol start={9} className="list-decimal space-y-1 pl-6">
             <li>SSKV: A Year of Academic Excellence and Institutional Growth</li>
             <li>Beyond the Classroom: Student Achievements, Social Responsibility and Community Engagement</li>
@@ -523,7 +524,6 @@ export default function NewslettersPage() {
 
           <SectionHeading
             title="College Newsletters & Magazines"
-            subtitle={`"Reflections" — the SSKV College magazine launched in February 2016`}
           />
 
           <Chronicles />
@@ -536,6 +536,12 @@ export default function NewslettersPage() {
             >
 
               <div className="mb-10">
+
+                {n.intro && (
+                  <p className="mx-auto mb-6 max-w-2xl text-center text-lg text-neutral-600">
+                    {n.intro}
+                  </p>
+                )}
 
                 {/* Newsletter Heading */}
                 <div className="flex items-center gap-3 mb-4">
