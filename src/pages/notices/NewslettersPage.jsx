@@ -38,6 +38,7 @@ const newsletters = [
     title: 'SSKV Reflections Magazine 2026–27',
     year: 'Academic Year 2026–2027 | Issue 1',
     file: 'sskv_reflection_issue_1.pdf',
+    details: Reflections,
     available: true,
     displayType: 'link',
   },
@@ -325,6 +326,178 @@ function MagazineCard({ magazine }) {
   );
 }
 
+const editors = [
+  ['Dr. K. Thirumamagal', 'Principal – Chief Editor', 'Administration', 'principal@sskvcollege.edu.in', '/administration/principal', 'principal'],
+  ['Ms. H. Anusha', 'Editor', 'English', 'cuttiepies007@gmail.com', '/pdfs/faculty/english/h-anusha.pdf', 'Editor'],
+  ['Dr. B. Valli', 'Associate Editor', 'Tamil', 'sanjusaravanan2014@gmail.com', '/pdfs/faculty/tamil/dr-b-valli.pdf', 'Associateeditor'],
+  ['Dr. P. Anandhalakshmi', 'Editorial Board Member', 'Commerce', 'bcomgeneral49@gmail.com', '/pdfs/faculty/bcom-general/p-anandhalakshmi.pdf', 'Boardmember1'],
+  ['Ms. R. K. Ramya', 'Editorial Board Member', 'Computer Science', 'ramya19111985@gmail.com', '/pdfs/faculty/bca/rk-ramya.pdf', 'Boardmember2'],
+];
+
+const articles = [
+  'Academic Enrichment and Teaching Learning Excellence',
+  'Student Induction, Orientation & Career Advancement',
+  'Entrepreneurship, Industry Linkages and Skill Development',
+  'Health, Wellness & Social Awareness Initiatives',
+  'Environment, Sustainability & Eco-Conscious Practices',
+  'Sports, Fitness & Youth Engagement',
+  'Cultural Heritage, Values & Institutional Celebrations',
+  'Celebrating Academic Excellence',
+];
+
+function EditorialBoard({ magazine = false }) {
+  return (
+    <section>
+      <h3 className="text-xl font-bold text-primary-800">Editorial Board Members</h3>
+      <ul className="divide-y divide-neutral-200 text-sm">
+        {editors.map(([name, role, department, contact, profile, mailbox]) => {
+          const email = magazine ? `${mailbox}@sskvcollege.edu.in` : contact;
+          return (
+          <li key={email} className="grid items-center gap-1 py-4 md:grid-cols-3 md:gap-3">
+            <a className="font-bold text-primary-800 underline underline-offset-4" href={profile} target="_blank" rel="noopener noreferrer">{name}</a>
+            <div>{role}<br /><span className="text-neutral-500">{department}</span></div>
+            <a className="break-all text-primary-700 hover:underline" href={`mailto:${email}`}>{email}</a>
+          </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
+function Publisher() {
+  return (
+    <section>
+      <h3 className="mb-2 text-xl font-bold text-primary-800">Publisher</h3>
+      <address className="not-italic">S.S.K.V. College of Arts &amp; Science for Women<br />Krishnapuram Post, Kizhambi, Kanchipuram – 631551, Tamil Nadu, India.</address>
+    </section>
+  );
+}
+
+function Reflections() {
+  return (
+    <article className="mb-8 overflow-hidden rounded-2xl border border-neutral-200 bg-white text-neutral-700 leading-relaxed">
+      <header className="bg-primary-800 px-6 py-7 text-center text-white">
+        <p className="text-xs font-semibold uppercase tracking-widest">College Magazine</p>
+        <h2 className="my-2 text-3xl font-bold text-white">Reflections Unbound</h2>
+        <p className="text-sm">Every voice has a story. Every thought deserves expression. Every creation leaves a reflection.</p>
+      </header>
+      <div className="space-y-6 p-5 sm:p-8">
+        <p>Reflections Unbound is the college magazine of S.S.K.V. College of Arts &amp; Science for Women, providing a vibrant platform for the expression of creativity, knowledge, imagination and intellectual curiosity.</p>
+        <p>It brings together the voices of students and faculty members through literary works, creative expressions, artistic contributions and thought-provoking perspectives.</p>
+        <dl className="grid grid-cols-2 gap-4 rounded-xl bg-primary-50 p-5 text-sm sm:grid-cols-3">
+          {[
+            ['Title', 'Reflections Unbound'], ['Starting Year', '2016, revived in 2026'], ['Frequency', 'Three issues per year'],
+            ['Format', 'Online'], ['Type of Publication', 'College Magazine'], ['Language', 'English'],
+          ].map(([label, value]) => (
+            <div key={label}><dt className="font-semibold text-primary-800">{label}</dt><dd>{value}</dd></div>
+          ))}
+          <div className="col-span-full">
+            <dt className="font-semibold text-primary-800">Subject</dt>
+            <dd>Literature, Creative Writing, Education, Arts, Culture, Student Activities and Institutional Achievements</dd>
+          </div>
+        </dl>
+        <Publisher />
+        <details>
+          <summary className="cursor-pointer text-lg font-bold text-primary-800">Aim and Scope</summary>
+          <p className="my-3">Reflections aims to provide a creative and intellectual platform for students and faculty members to express their thoughts, ideas, talents and perspectives through literature, art and creative writing. The magazine seeks to encourage originality, imagination, critical thinking, communication skills and a spirit of literary and cultural appreciation among the academic community.</p>
+          <p>Reflections welcomes contributions in the following areas</p>
+          <ul className="mt-2 list-disc space-y-1 pl-6">
+            <li>Poetry, short stories and creative writing</li>
+            <li>Essays, articles and literary interpretations</li>
+            <li>Student perspectives on education and contemporary issues</li>
+            <li>Faculty reflections and academic contributions</li>
+            <li>Art, paintings, illustrations and photography</li>
+            <li>Tamil and English literary contributions</li>
+            <li>Cultural heritage, traditions and social awareness</li>
+            <li>Campus experiences, student achievements and institutional activities</li>
+            <li>Women’s empowerment, leadership and social responsibility</li>
+            <li>Innovative ideas, emerging trends and interdisciplinary perspectives</li>
+          </ul>
+        </details>
+        <EditorialBoard magazine />
+        <table className="w-full text-left text-sm">
+          <thead className="bg-primary-50 text-primary-800">
+            <tr><th className="p-3">Publication Period</th><th className="p-3">Bibliographic Details</th></tr>
+          </thead>
+          <tbody className="divide-y divide-neutral-200">
+            {['June – August', 'September – December', 'January – March'].map((period, index) => (
+              <tr key={period}><td className="p-3">{period}</td><td className="p-3">Volume 1, Issue {index + 1}</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <details className="border-t border-neutral-200 pt-4">
+          <summary className="cursor-pointer text-lg font-bold text-primary-800">Author Guidelines</summary>
+          <p className="mt-3">Reflections welcomes original and creative contributions from students and faculty members of S.S.K.V. College of Arts &amp; Science for Women.</p>
+          <h4 className="my-3 font-bold text-primary-800">Submission Categories</h4>
+          <ul className="list-disc space-y-1 pl-6">
+            <li>Poetry and short stories</li>
+            <li>Essays and articles</li>
+            <li>Literary and creative writing</li>
+            <li>Artwork, illustrations and photography</li>
+            <li>Reflections on education, society and culture</li>
+            <li>Faculty contributions and student experiences</li>
+          </ul>
+          <h4 className="my-3 font-bold text-primary-800">Submission Requirements</h4>
+          <ol className="list-decimal space-y-1 pl-6">
+            <li>All submissions must be original and unpublished.</li>
+            <li>Articles must be submitted in English or Tamil.</li>
+            <li>Contributions should be relevant to the theme and objectives of the magazine.</li>
+            <li>Authors must provide their full name, designation or course, department and contact details.</li>
+            <li>Articles must be properly titled and submitted in an editable digital format.</li>
+            <li>Photographs and artwork must be original or submitted with appropriate permissions.</li>
+            <li>Plagiarised or previously published material will not be considered.</li>
+            <li>The editorial board reserves the right to edit submissions for language, clarity and presentation.</li>
+            <li>Publication is subject to editorial review and approval.</li>
+            <li>Submission does not guarantee publication.</li>
+          </ol>
+        </details>
+      </div>
+    </article>
+  );
+}
+
+function Chronicles() {
+  return (
+    <article className="mb-12 overflow-hidden rounded-2xl border border-neutral-200 bg-white text-neutral-700 leading-relaxed">
+      <header className="bg-primary-800 px-6 py-7 text-center text-white">
+        <p className="text-xs font-semibold uppercase tracking-widest">Annual Institutional Newsletter</p>
+        <h2 className="my-2 text-3xl font-bold text-white">SSKV Chronicles</h2>
+        <p className="text-sm">A Yearly Chronicle of Academic Excellence, Institutional Achievements and Campus Life.</p>
+      </header>
+      <div className="space-y-6 p-5 sm:p-8">
+        <p>SSKV Chronicles is the annual institutional newsletter of S.S.K.V. College of Arts &amp; Science for Women. It documents the academic accomplishments, curricular and co-curricular activities, faculty contributions, student achievements, extension programmes, institutional initiatives and significant events of the college.</p>
+        <p>It serves as a record of the institution’s progress, accomplishments and continuing commitment to women’s education.</p>
+        <dl className="grid grid-cols-2 gap-4 rounded-xl bg-primary-50 p-5 text-sm sm:grid-cols-3">
+          {[
+            ['Title', 'SSKV Chronicles'], ['Starting Year', 'To be confirmed'], ['Frequency', 'Annual'],
+            ['Format', 'Online'], ['Type of Publication', 'Newsletter'], ['Language', 'English'],
+          ].map(([label, value]) => (
+            <div key={label}><dt className="font-semibold text-primary-800">{label}</dt><dd>{value}</dd></div>
+          ))}
+          <div className="col-span-full">
+            <dt className="font-semibold text-primary-800">Subject</dt>
+            <dd>Higher Education – Institutional Activities, Academic Developments, Student Achievements, Faculty Achievements, Extension Activities and Campus Events</dd>
+          </div>
+        </dl>
+        <EditorialBoard />
+        <Publisher />
+        <details className="border-t border-neutral-200 pt-4">
+          <summary className="cursor-pointer text-lg font-bold text-primary-800">Articles</summary>
+          <ol className="mt-3 list-decimal space-y-1 pl-6">
+            {articles.map(title => <li key={title}>{title}</li>)}
+          </ol>
+          <h4 className="my-3 font-bold text-primary-800">Proposed articles for 2026</h4>
+          <ol start={9} className="list-decimal space-y-1 pl-6">
+            <li>SSKV: A Year of Academic Excellence and Institutional Growth</li>
+            <li>Beyond the Classroom: Student Achievements, Social Responsibility and Community Engagement</li>
+          </ol>
+        </details>
+      </div>
+    </article>
+  );
+}
+
 // Main Newsletter Page
 export default function NewslettersPage() {
   return (
@@ -347,6 +520,8 @@ export default function NewslettersPage() {
             title="College Newsletters & Magazines"
             subtitle={`"Reflections" — the SSKV College magazine launched in February 2016`}
           />
+
+          <Chronicles />
 
           {newsletters.map((n, i) => (
 
@@ -376,6 +551,8 @@ export default function NewslettersPage() {
 
                   </div>
                 </div>
+
+                {n.details && <n.details />}
 
                 {/* Display Newsletter or Magazine */}
                 {n.available ? (

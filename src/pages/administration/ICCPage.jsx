@@ -12,7 +12,7 @@ const members = [
   { name: 'Dr. K. Thirumamagal', designation: 'Principal', role: 'Presiding Officer', contact: '9994745157' },
   { name: 'R.K. Ramya', designation: 'HOD, Department of BCA', role: 'Faculty Member', contact: '9940749481' },
   { name: 'N. Ramya', designation: 'Assistant Professor, Department of Mathematics', role: 'Faculty Member', contact: '9944561867' },
-  { name: 'Mr. T.V. Jaganathan', designation: 'Office Superintendent', role: 'Non-Teaching Member', contact: '9381080510' },
+  { name: 'Mrs. Gayathri', designation: 'Office Superintendent', role: 'Non-Teaching Member', contact: '9150072407' },
   { name: 'Dr. H. Varalakshmi', designation: 'Health & Safety Officer', role: 'Non-Teaching Member', contact: '8680023003' },
   { name: 'R. Aarthi', designation: 'II Year AI', role: 'Student Member', contact: '—' },
   { name: 'M. Thaibunnisa', designation: 'I MA English', role: 'Student Member', contact: '—' },

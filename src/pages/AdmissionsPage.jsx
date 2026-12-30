@@ -201,7 +201,7 @@ export default function AdmissionsPage() {
             {/* Mobile FIXED */}
             <div className="flex gap-3 mb-3">
               <FaMobileAlt />
-              <span>8680023003 / 7904428316</span>
+              <span>8680023003</span>
             </div>
 
             {/* Email */}

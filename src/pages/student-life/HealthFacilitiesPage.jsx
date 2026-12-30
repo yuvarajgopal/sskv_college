@@ -54,7 +54,7 @@ export default function HealthFacilitiesPage() {
               <div className="text-center">
                 <div className="w-60 mx-auto overflow-hidden rounded-2xl shadow-lg">
                   <img 
-                    src="/images/health/varalakshmi.jpg"
+                    src="/images/health/varalakshmi.png"
                     alt="Dr Varalakshmi"
                     className="w-full aspect-[4/5] object-cover"
                   />

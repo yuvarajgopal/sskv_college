@@ -29,29 +29,25 @@ const management = [
 
 const staff = [
   { 
-    name: 'Mr. T.V.Jaganath',  
+    name: 'Ms. S. Gayathri',  
     designation: 'office superintendent', 
-    photo: '/images/staff/jaganath.jpg'
+     photo: '/images/staff/gayathri.png'
   },
   { 
-    name: 'Ms. S. Gayathri',           
+    name: 'Ms. Radha',          
     designation: 'Head Clerk', 
-    photo: '/images/staff/gayathri.jpg'
+   photo: '/images/staff/radha.png'
   },
+ 
   { 
-    name: 'Ms. S. Latha',   
-    designation: 'Clerk — Account Section', 
-    photo: '/images/staff/latha.jpg'
-  },
-  { 
-    name: 'Ms. Radha',   
+    name: 'Ms. K.Pavithra',   
     designation: 'Clerk — Student Section / Admission', 
-    photo: '/images/staff/radha.jpg'
+    photo: '/images/staff/pavithra.png'
   },
   { 
-    name: 'Mr. Sanjay Kumar Acharya', 
+    name: 'Mr.E.Rajesh', 
     designation: 'Clerk — Accounts Section',
-    photo: '/images/staff/sanjay.jpg'
+    photo: '/images/staff/rajesh.png'
   },
 ];
 
