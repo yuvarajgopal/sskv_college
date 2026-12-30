@@ -333,7 +333,7 @@ const editors = [
   ['Ms. H. Anusha', 'Editor', 'English', 'editor@sskvcollege.edu.in', '/pdfs/faculty/english/h-anusha.pdf', 'Editor'],
   ['Dr. B. Valli', 'Associate Editor', 'Tamil', 'associateeditor@sskvcollege.edu.in', '/pdfs/faculty/tamil/dr-b-valli.pdf', 'Associateeditor'],
   ['Dr. P. Anandhalakshmi', 'Editorial Board Member', 'Commerce', 'boardmember1@sskvcollege.edu.in', '/pdfs/faculty/bcom-general/p-anandhalakshmi.pdf', 'Boardmember1'],
-  ['Ms. R. K. Ramya', 'Editorial Board Member', 'Computer Science', 'Boardmember2@sskvcollege.edu.in', '/pdfs/faculty/bca/rk-ramya.pdf', 'Boardmember2'],
+  ['Ms. R. K. Ramya', 'Editorial Board Member', 'Computer Science', 'boardmember2@sskvcollege.edu.in', '/pdfs/faculty/bca/rk-ramya.pdf', 'Boardmember2'],
 ];
 
 const articles = [
