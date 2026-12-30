@@ -1,5 +1,6 @@
 
 import { useState, useCallback } from 'react';
+import { Link } from 'react-router-dom';
 import {
   FaNewspaper,
   FaDownload,
@@ -354,7 +355,11 @@ function EditorialBoard({ magazine = false }) {
           const email = magazine ? `${mailbox}@sskvcollege.edu.in` : contact;
           return (
           <li key={email} className="grid items-center gap-1 py-4 md:grid-cols-3 md:gap-3">
-            <a className="font-bold text-primary-800 underline underline-offset-4" href={profile} target="_blank" rel="noopener noreferrer">{name}</a>
+            {profile.startsWith('/pdfs/') ? (
+              <a className="font-bold text-primary-800 underline underline-offset-4" href={profile} target="_blank" rel="noopener noreferrer">{name}</a>
+            ) : (
+              <Link className="font-bold text-primary-800 underline underline-offset-4" to={profile}>{name}</Link>
+            )}
             <div>{role}<br /><span className="text-neutral-500">{department}</span></div>
             <a className="break-all text-primary-700 hover:underline" href={`mailto:${email}`}>{email}</a>
           </li>
